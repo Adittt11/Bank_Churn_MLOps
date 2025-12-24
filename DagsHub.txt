@@ -1,0 +1,31 @@
+DAGSHUB MLFLOW TRACKING - BANK CHURN CLASSIFICATION
+Made Aditya Nugraha Arya Putra
+
+===================================================================
+REPOSITORY INFORMATION
+===================================================================
+
+DagsHub Repository: https://dagshub.com/Adittt11/Bank_Churn_MLOps
+GitHub Repository: https://github.com/Adittt11/Bank_Churn_MLOps
+Visibility: Public
+
+===================================================================
+MLFLOW TRACKING
+===================================================================
+
+MLflow Tracking URI: https://dagshub.com/Adittt11/Bank_Churn_MLOps.mlflow
+
+Model: Random Forest Classifier
+Dataset: Bank Customer Churn (10,000 records)
+Features: 12 features (after preprocessing)
+Target: Exited (binary classification)
+
+===================================================================
+EXPERIMENTS TRACKED
+===================================================================
+
+- Hyperparameters (n_estimators, max_depth, min_samples_split, etc.)
+- Metrics (accuracy, precision, recall, f1-score, ROC-AUC)
+- Model artifacts (trained model .pkl file)
+- Confusion matrix
+- Feature importance
